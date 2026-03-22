@@ -1,0 +1,24 @@
+
+HEART DISEASE PREDICTION PROJECT SUMMARY
+=========================================
+
+Dataset Information:
+- Total patients: 918
+- Patients with disease: 508
+- Patients without disease: 410
+
+Key Findings:
+- Average age with disease: 55.9
+- Average age without disease: 50.6
+- Average cholesterol with disease: 249.1
+- Average cholesterol without disease: 239.1
+
+Model Performance:
+- Accuracy: 71.7%
+- Most important factor: MaxHR
+
+Features Used:
+Age
+Cholesterol
+RestingBP
+MaxHR
